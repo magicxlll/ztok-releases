@@ -1,13 +1,13 @@
 {
   "appId": "ztok",
-  "versionName": "0.1.1-debug",
-  "versionCode": 5001,
-  "apkName": "zTok-v0.1.1-b5001-debug.apk",
-  "sha256": "58f91e7a028750e1c70fc050c5a972be27e8c86c511994933f9b71e6ca5c8aa1",
-  "sizeBytes": 254268758,
-  "releaseTag": "v0.1.1-debug",
-  "downloadUrl": "https://github.com/magicxlll/ztok-releases/releases/download/v0.1.1-debug/zTok-v0.1.1-b5001-debug.apk",
-  "changelog": "Đưa 4 icon điều khiển xuống dưới caption video, sửa tự chuyển video & nút âm lượng khi tắt màn hình/tai nghe, bổ sung giữ giảm âm để tăng âm lượng và auto-check OTA.",
-  "builtAt": "2026-12-11T07:34:58Z",
+  "versionName": "0.1.2-debug",
+  "versionCode": 5002,
+  "apkName": "zTok-v0.1.2-b5002-debug.apk",
+  "sha256": "bcd7366823fb0d7d2d1225021df2b83fe8651d600a058c0a76cb2d61889fcecf",
+  "sizeBytes": 254231894,
+  "releaseTag": "v0.1.2-debug",
+  "downloadUrl": "https://github.com/magicxlll/ztok-releases/releases/download/v0.1.2-debug/zTok-v0.1.2-b5002-debug.apk",
+  "changelog": "Đưa 4 icon phóng to lên trên dòng âm thanh (không đè caption), sửa tự chuyển video khi hết bài/tắt màn hình (kể cả 0 lặp) và sửa nút tăng âm lượng chuyển bài khi tắt màn hình.",
+  "builtAt": "2026-12-15T09:46:53Z",
   "channel": "debug"
 }
