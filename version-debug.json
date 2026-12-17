@@ -1,13 +1,13 @@
 {
   "appId": "ztok",
-  "versionName": "0.1.2-debug",
-  "versionCode": 5002,
-  "apkName": "zTok-v0.1.2-b5002-debug.apk",
-  "sha256": "bcd7366823fb0d7d2d1225021df2b83fe8651d600a058c0a76cb2d61889fcecf",
-  "sizeBytes": 254231894,
-  "releaseTag": "v0.1.2-debug",
-  "downloadUrl": "https://github.com/magicxlll/ztok-releases/releases/download/v0.1.2-debug/zTok-v0.1.2-b5002-debug.apk",
-  "changelog": "Đưa 4 icon phóng to lên trên dòng âm thanh (không đè caption), sửa tự chuyển video khi hết bài/tắt màn hình (kể cả 0 lặp) và sửa nút tăng âm lượng chuyển bài khi tắt màn hình.",
-  "builtAt": "2026-12-15T09:46:53Z",
+  "versionName": "0.1.4-debug",
+  "versionCode": 5004,
+  "apkName": "zTok-v0.1.4-b5004-debug.apk",
+  "sha256": "4a9399c87e361060063070b1f74371ce233671ba8701edce3b97aea41556dfd5",
+  "sizeBytes": 254252374,
+  "releaseTag": "v0.1.4-debug",
+  "downloadUrl": "https://github.com/magicxlll/ztok-releases/releases/download/v0.1.4-debug/zTok-v0.1.4-b5004-debug.apk",
+  "changelog": "Nâng versionCode/versionName APK (47.4.5004) tránh báo trùng phiên bản 47.4.3 khi cài đè, cập nhật dock 4 icon zTok + Profile Quick Hub, sửa auto-next 0 lặp khi tắt màn hình và nút tăng âm lượng next bài.",
+  "builtAt": "2026-12-17T09:24:19Z",
   "channel": "debug"
 }
